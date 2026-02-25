@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Contato</h1>
+  <form id="form-contato">
+    <input type="text" id="nome" placeholder="Nome" required>
+    <input type="text" id="cep" placeholder="CEP" required>
+    <input type="text" id="endereco" placeholder="Endereço" readonly>
+    <textarea id="observacoes" placeholder="Observações"></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+  <div id="mensagem"></div>
+
+  <script src="js/contato.js"></script>
+</body>
+</html>
